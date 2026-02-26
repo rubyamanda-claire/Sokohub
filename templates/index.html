@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Sokohub</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css'%}">
+    <script src="{% static 'bootstrap/js/bootstrap.min.js'%}"></script>
+
+</head>
+<body>
+
+    <h1>WELCOME TO SOKOHUB WEB APPLICATION!</h1>
+     
+    <a href="{% url 'home' %}" class="btn btn-success ms-4">Home</a>
+    <a href="{% url 'about' %}" class="btn btn-success">About</a>
+    <a href="{% url 'contact' %}" class="btn btn-success">Contact</a>
+    <a href="{% url 'services' %}" class="btn btn-success">Services</a>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta hic provident ipsa nam eos earum maxime culpa illum, saepe ex recusandae aliquam quis, consectetur et voluptatem facere perspiciatis alias. Repudiandae.
+        Illo cum veniam excepturi placeat ullam vel. Nobis maiores ea ipsam aliquid molestiae animi, placeat a odio nesciunt tempore repellendus tenetur! Commodi nesciunt quis a temporibus fugiat impedit quas! Quod.
+        Iure sunt distinctio expedita laborum est ducimus dicta a, temporibus officiis commodi dolores reiciendis illo ipsam repudiandae repellat iusto doloribus nisi eveniet fuga quas numquam ad! Perspiciatis tempore fugiat tempora.</p>
+
+        <button>Shop Now!</button>
+
+        <br><br>
+
+        <img src="{% static 'images/sneakers.png' %}" alt="">
+        <img src="{% static 'images/sneakers1.png' %}" alt="">
+        <img src="{% static 'images/sneakers2.png' %}" alt="">
+        <img src="{% static 'images/sneakers3.png' %}" alt="">
+        <img src="{% static 'images/sneakers4.png' %}" alt="">
+        <img src="{% static 'images/sneakers5.png' %}" alt="">
+        <img src="{% static 'images/sneakers6.png' %}" alt="">
+        <img src="{% static 'images/sneakers7.png' %}" alt="">
+        
+        
+</body>
+</html>

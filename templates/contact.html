@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css'%}">
+    <script src="{% static 'bootstrap/js/bootstrap.min.js'%}"></script>
+
+
+    <style>
+
+        h1{
+            text-align: center;
+        }
+
+        img{
+            height: 250px;
+            width: 250px;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <h1>CONTACT US!</h1>
+
+    <a href="{% url 'home' %}" class="btn btn-success ms-4">Home</a>
+    <a href="{% url 'about' %}" class="btn btn-success">About</a>
+    <a href="{% url 'contact' %}" class="btn btn-success">Contact</a>
+    <a href="{% url 'services' %}" class="btn btn-success">Services</a>
+
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat fugiat cum mollitia reiciendis? Harum rem officiis at obcaecati, laborum similique tempora corporis aliquam est aperiam hic minus exercitationem debitis nisi!
+    Aperiam veritatis ipsa dolor pariatur fuga error ea laboriosam quas, vel officia est tempora eum, dolorem omnis commodi deleniti doloribus, nam iste velit ipsum sint molestiae! Repellendus beatae nihil dicta!</p>
+    
+    <img src="{% static 'images/sneakers5.png' %}" alt="">
+
+</body>
+</html>

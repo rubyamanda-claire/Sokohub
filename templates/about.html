@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+
+    {%load static%}
+
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css'%}">
+    <script src="{% static 'bootstrap/js/bootstrap.min.js'%}"></script>
+
+   
+</head>
+<body>
+    <h1 class="text-center">ABOUT SOKOHUB!</h1>
+
+     <a href="{% url 'home' %}" class="btn btn-success ms-4">Home</a>
+    <a href="{% url 'about' %}" class="btn btn-success">About</a>
+    <a href="{% url 'contact' %}" class="btn btn-success">Contact</a>
+    <a href="{% url 'services' %}" class="btn btn-success">Services</a>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo at quibusdam culpa. Quaerat, temporibus fuga! Qui odit odio dolorem consequuntur tenetur ipsa? Possimus quod esse accusamus nostrum et? Distinctio, adipisci.
+    Nisi porro cumque, error veniam rerum adipisci dolore magni sit minima est accusantium dolor id ipsa velit accusamus labore? Rerum sint optio, modi fugit praesentium odit obcaecati dolor qui dicta?
+    Dolor voluptas dicta explicabo tempore quo, qui deleniti incidunt quasi autem minima provident accusantium numquam velit rerum eius magnam natus asperiores voluptatum non commodi quisquam veritatis fugit! Quo, reprehenderit soluta!</p>
+    
+</body>
+</html>
